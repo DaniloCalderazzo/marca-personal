@@ -62,8 +62,8 @@ export const PROFILE = {
     'Traduzco problemas comerciales complejos en sistemas, modelos de datos y automatizaciones que los equipos realmente usan.',
   email: 'dancalde15@gmail.com',
   githubUrl: 'https://github.com/DaniloCalderazzo',
-  linkedinUrl: 'https://www.linkedin.com',
-  instagramUrl: 'https://www.instagram.com',
+  linkedinUrl: 'https://www.linkedin.com/in/danilocalderazzo',
+  instagramUrl: 'https://www.instagram.com/doble._.zeta/',
 };
 
 export const TICKET_CATEGORIES: TicketCategory[] = [
