@@ -34,6 +34,8 @@ export interface ProjectTicket {
   architecture: ArchNode[];
   impact: string;
   barcodeSeed: number;
+  imagePath: string;
+  retroStyle: 'cine' | 'festival' | 'estadio' | 'pass';
   featuredInHero?: boolean;
 }
 
@@ -110,6 +112,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'A la fecha se han vendido más de 300.000 tickets con esta aplicación, transformándose en un activo operativo central para múltiples eventos y temporadas.',
     barcodeSeed: 101,
+    imagePath: './images/criollas-2024.svg',
+    retroStyle: 'festival',
     featuredInHero: true,
   },
   {
@@ -148,6 +152,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'Integración exitosa en producción durante un evento masivo de varios días, consolidando el puente entre hardware de pagos y ticketing propio.',
     barcodeSeed: 202,
+    imagePath: './images/semana-cerveza-59.svg',
+    retroStyle: 'cine',
     featuredInHero: true,
   },
   {
@@ -186,6 +192,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'Migración completada en tiempo y forma con todo el equipo alineado, dejando una base cloud mucho más preparada para los picos de demanda que vinieron después.',
     barcodeSeed: 303,
+    imagePath: './images/cosquin-aws-2023.svg',
+    retroStyle: 'pass',
     featuredInHero: true,
   },
   {
@@ -224,6 +232,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'Un sistema renovado de punta a punta en producción para AUF, listo para escalar temporadas y requerimientos futuros sin deuda arrastrada.',
     barcodeSeed: 404,
+    imagePath: './images/auf-carnets-2025.svg',
+    retroStyle: 'estadio',
     featuredInHero: true,
   },
   {
@@ -262,6 +272,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'Hito diferencial en el mercado local: primeros en lograr descuentos y ventas únicas por tarjeta en un evento de la Selección Uruguaya.',
     barcodeSeed: 505,
+    imagePath: './images/seleccion-descuentos-2024.svg',
+    retroStyle: 'estadio',
   },
   {
     id: 'cosquin-fecha-multiple-2023',
@@ -299,6 +311,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'Se convirtió en una palanca comercial clave: fue la llave que nos dio entrada a gran parte de los festivales que la plataforma vende hoy.',
     barcodeSeed: 606,
+    imagePath: './images/cosquin-fecha-multiple-2023.svg',
+    retroStyle: 'festival',
   },
   {
     id: 'analiticas-tickets-2024',
@@ -336,6 +350,8 @@ export const PROJECT_TICKETS: ProjectTicket[] = [
     impact:
       'Base de Business Intelligence renovada y consistente que soporta decisiones diarias de negocio sobre el comportamiento real de venta de entradas.',
     barcodeSeed: 707,
+    imagePath: './images/analiticas-tickets-2024.svg',
+    retroStyle: 'cine',
   },
 ];
 

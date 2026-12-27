@@ -18,12 +18,12 @@ export const Navbar: React.FC = () => {
         {/* Brand */}
         <a
           href="#inicio"
-          className="inline-flex items-center gap-2.5 font-display font-bold text-base sm:text-lg tracking-tight text-ink group"
+          className="inline-flex items-center gap-2.5 font-display font-bold text-base sm:text-lg tracking-tight text-ink group whitespace-nowrap"
         >
           <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-ink text-paper border-2 border-ink group-hover:bg-stamp-orange transition-colors">
             <Ticket className="w-4 h-4 -rotate-12" />
           </span>
-          <span>{PROFILE.shortLogo}</span>
+          <span>{PROFILE.name}</span>
         </a>
 
         {/* Live status badge */}

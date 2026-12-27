@@ -8,7 +8,7 @@ import {
   X,
 } from 'lucide-react';
 import { ProjectTicket } from '../data/content';
-import { Barcode } from './Barcode';
+import { QrArt } from './QrArt';
 
 interface TicketModalProps {
   ticket: ProjectTicket | null;
@@ -186,8 +186,8 @@ export const TicketModal: React.FC<TicketModalProps> = ({
                     </p>
                   </div>
 
-                  <div className="mt-5 pt-4 border-t border-dashed border-ink/30">
-                    <div className="flex flex-wrap gap-1.5 mb-3">
+                  <div className="mt-5 pt-4 border-t border-dashed border-ink/30 flex items-center justify-between gap-3">
+                    <div className="flex flex-wrap gap-1.5">
                       {ticket.tags.map((tag) => (
                         <span
                           key={tag}
@@ -197,7 +197,7 @@ export const TicketModal: React.FC<TicketModalProps> = ({
                         </span>
                       ))}
                     </div>
-                    <Barcode seed={ticket.barcodeSeed} height={24} className="w-full" />
+                    <QrArt seed={ticket.barcodeSeed} size={56} accent={ticket.accentHex} className="shrink-0" />
                   </div>
                 </div>
               </div>

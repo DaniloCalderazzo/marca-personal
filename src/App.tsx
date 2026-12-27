@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, BookOpen, Clock, Layers, Ticket } from 'lucide-react';
+import { ArrowUpRight, Clock, Layers, Ticket } from 'lucide-react';
 import {
   BLOG_POSTS,
   BlogPost,
@@ -104,7 +104,7 @@ export const App: React.FC = () => {
           {/* Tickets Grid */}
           <motion.div
             layout
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7 items-stretch"
           >
             {filteredTickets.map((ticket, index) => (
               <motion.div
@@ -225,12 +225,8 @@ export const App: React.FC = () => {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 py-20 lg:py-28">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
               <div>
-                <div className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.2em] text-stamp-blue mb-2">
-                  <BookOpen className="w-4 h-4" />
-                  Cuaderno de Campo · Blog
-                </div>
                 <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-ink leading-[1.04]">
-                  Notas pragmáticas, claras y didácticas.
+                  Cuaderno de campo — Blog
                 </h2>
               </div>
               <p className="text-sm text-inkSoft max-w-sm">
